@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-30T07:04:39.337707+00:00",
+  "last_checked": "2026-11-30T22:08:38.767072+00:00",
   "matches": [
     {
       "id": "tm_evt1",
@@ -7200,6 +7200,46 @@
       ],
       "date": "2027-01-29",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA3Ox"
+    },
+    {
+      "id": "tm_G5eVZ_9NqcqY9",
+      "artist": "Josh Ross",
+      "venue": "The Senate",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-04-15",
+      "url": "https://www.ticketmaster.com/josh-ross-columbia-south-carolina-04-15-2027/event/2D006578DDB5DC17"
+    },
+    {
+      "id": "tm_1AeFZ_9GkBI23us",
+      "artist": "Josh Ross",
+      "venue": "FIVE",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-03-27",
+      "url": "https://www.axs.com/events/1721119/josh-ross-tickets?skin=five"
+    },
+    {
+      "id": "tm_G5eVZ_9CG2Uil",
+      "artist": "Josh Ross",
+      "venue": "The Underground",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-04-17",
+      "url": "https://www.ticketmaster.com/josh-ross-charlotte-north-carolina-04-17-2027/event/2D0065738C3F6B2B"
+    },
+    {
+      "id": "tm_vvG1zZ_9f1wL81",
+      "artist": "Josh Ross",
+      "venue": "Buckhead Theatre by SCANA Energy",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-03-26",
+      "url": "https://www.ticketmaster.com/josh-ross-atlanta-georgia-03-26-2027/event/0E0065750AC9F40A"
     }
   ]
 }
