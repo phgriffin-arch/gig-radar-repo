@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-30T22:08:38.767072+00:00",
+  "last_checked": "2026-12-01T15:02:22.535925+00:00",
   "matches": [
     {
       "id": "tm_evt1",
@@ -7240,6 +7240,46 @@
       ],
       "date": "2027-03-26",
       "url": "https://www.ticketmaster.com/josh-ross-atlanta-georgia-03-26-2027/event/0E0065750AC9F40A"
+    },
+    {
+      "id": "tm_G5eVZ_9r5igpJ",
+      "artist": "Russell Dickerson",
+      "venue": "Firefly Distillery",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-08-19",
+      "url": "https://www.ticketmaster.com/russell-dickerson-summer-smackdown-tour-north-charleston-south-carolina-08-19-2027/event/2D0065778BB355A6"
+    },
+    {
+      "id": "tm_rZ7HnEZ1Afo8ff",
+      "artist": "CHASE MATTHEWS",
+      "venue": "The Refinery",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-06-03",
+      "url": "https://www.ticketweb.com/event/chase-matthews-the-refinery-tickets/14450514"
+    },
+    {
+      "id": "tm_vvG1zZ_9DhayiL",
+      "artist": "Jamey Johnson",
+      "venue": "Coca-Cola Roxy",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-03-19",
+      "url": "https://www.ticketmaster.com/jamey-johnson-me-maple-atlanta-georgia-03-19-2027/event/0E00657EDB279B1F"
+    },
+    {
+      "id": "tm_G5eVZ_9rUH_s2",
+      "artist": "Russell Dickerson",
+      "venue": "Skyla Credit Union Amphitheatre",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-06-19",
+      "url": "https://www.ticketmaster.com/russell-dickerson-summer-smackdown-tour-charlotte-north-carolina-06-19-2027/event/2D006577B6F19C4F"
     }
   ]
 }
