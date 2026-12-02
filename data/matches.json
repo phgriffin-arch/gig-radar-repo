@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-01T15:02:22.535925+00:00",
+  "last_checked": "2026-12-02T14:57:31.302987+00:00",
   "matches": [
     {
       "id": "tm_evt1",
@@ -7280,6 +7280,26 @@
       ],
       "date": "2027-06-19",
       "url": "https://www.ticketmaster.com/russell-dickerson-summer-smackdown-tour-charlotte-north-carolina-06-19-2027/event/2D006577B6F19C4F"
+    },
+    {
+      "id": "tm_Z7r9jZ1AAAEF_",
+      "artist": "Josh Ross",
+      "venue": "FIVE",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-03-27",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAEF_"
+    },
+    {
+      "id": "abs_touring_artist_alert!_samantha_fish_2026-12-09_22",
+      "artist": "Touring Artist Alert! Samantha Fish",
+      "venue": "Touring Artist Alert! Samantha Fish w/ Cedric Burnside, Daddy Long Legs at Center Stage, Atlanta",
+      "genres": [
+        "blues"
+      ],
+      "date": "2026-12-09",
+      "url": "https://www.facebook.com/events/1983295345723519"
     }
   ]
 }
