@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-02T14:57:31.302987+00:00",
+  "last_checked": "2026-12-03T17:09:38.747426+00:00",
   "matches": [
     {
       "id": "tm_evt1",
@@ -7300,6 +7300,36 @@
       ],
       "date": "2026-12-09",
       "url": "https://www.facebook.com/events/1983295345723519"
+    },
+    {
+      "id": "tm_G5eVZ_b6rZ2-w",
+      "artist": "Ella Langley",
+      "venue": "Spectrum Center",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-04-22",
+      "url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-charlotte-north-carolina-04-22-2027/event/2D006581DE00F872"
+    },
+    {
+      "id": "tm_G5eVZ_bk0Cb-9",
+      "artist": "Treaty Oak Revival",
+      "venue": "Credit One Stadium ",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-09-23",
+      "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-charleston-south-carolina-09-23-2027/event/2D006581A4398857"
+    },
+    {
+      "id": "tm_G5eVZ_92QjBd_",
+      "artist": "Russell Dickerson",
+      "venue": "Live Oak Bank Pavilion",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-06-18",
+      "url": "https://www.ticketmaster.com/russell-dickerson-summer-smackdown-tour-wilmington-north-carolina-06-18-2027/event/2D006573DA73A0D9"
     }
   ]
 }
