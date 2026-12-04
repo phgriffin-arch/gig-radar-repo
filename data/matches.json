@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-03T17:09:38.747426+00:00",
+  "last_checked": "2026-12-04T09:32:54.030680+00:00",
   "matches": [
     {
       "id": "tm_evt1",
@@ -7330,6 +7330,38 @@
       ],
       "date": "2027-06-18",
       "url": "https://www.ticketmaster.com/russell-dickerson-summer-smackdown-tour-wilmington-north-carolina-06-18-2027/event/2D006573DA73A0D9"
+    },
+    {
+      "id": "tm_Z7r9jZ1AAAfq4",
+      "artist": "Maia Sharp",
+      "venue": "The Mockingbird - SC",
+      "genres": [
+        "Country Folk",
+        "Country"
+      ],
+      "date": "2027-01-22",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAfq4"
+    },
+    {
+      "id": "tm_Z7r9jZ1AAAfqf",
+      "artist": "Maia Sharp",
+      "venue": "The Mockingbird - SC",
+      "genres": [
+        "Country Folk",
+        "Country"
+      ],
+      "date": "2027-01-23",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAfqf"
+    },
+    {
+      "id": "abs_touring_artist_alert!_samantha_fish_2026-12-09_20",
+      "artist": "Touring Artist Alert! Samantha Fish",
+      "venue": "Touring Artist Alert! Samantha Fish w/ Cedric Burnside, Daddy Long Legs at Center Stage, Atlanta",
+      "genres": [
+        "blues"
+      ],
+      "date": "2026-12-09",
+      "url": "https://www.facebook.com/events/1983295345723519"
     }
   ]
 }
