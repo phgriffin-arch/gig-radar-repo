@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-06T11:32:56.403234+00:00",
+  "last_checked": "2026-12-06T20:03:35.679762+00:00",
   "matches": [
     {
       "id": "tm_evt1",
@@ -7365,6 +7365,16 @@
     },
     {
       "id": "abs_touring_artist_alert!_samantha_fish_2026-12-09_16",
+      "artist": "Touring Artist Alert! Samantha Fish",
+      "venue": "Touring Artist Alert! Samantha Fish w/ Cedric Burnside, Daddy Long Legs at Center Stage, Atlanta",
+      "genres": [
+        "blues"
+      ],
+      "date": "2026-12-09",
+      "url": "https://www.facebook.com/events/1983295345723519"
+    },
+    {
+      "id": "abs_touring_artist_alert!_samantha_fish_2026-12-09_13",
       "artist": "Touring Artist Alert! Samantha Fish",
       "venue": "Touring Artist Alert! Samantha Fish w/ Cedric Burnside, Daddy Long Legs at Center Stage, Atlanta",
       "genres": [
