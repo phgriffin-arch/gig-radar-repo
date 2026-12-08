@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-08T04:05:05.030036+00:00",
+  "last_checked": "2026-12-08T17:53:10.333615+00:00",
   "matches": [
     {
       "id": "tm_evt1",
@@ -7425,6 +7425,26 @@
       ],
       "date": "2026-12-09",
       "url": "https://www.facebook.com/events/1983295345723519"
+    },
+    {
+      "id": "tm_vvG1zZ_b6etpzs",
+      "artist": "Emily Ann Roberts",
+      "venue": "Buckhead Theatre by SCANA Energy",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-06-04",
+      "url": "https://www.ticketmaster.com/emily-ann-roberts-the-thread-tour-atlanta-georgia-06-04-2027/event/0E006581C2A56E31"
+    },
+    {
+      "id": "tm_vvG1zZ_b3c3IP_",
+      "artist": "Lee Brice",
+      "venue": "Trilith LIVE",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-02-26",
+      "url": "https://www.ticketmaster.com/butler-lexus-presents-lee-brice-live-fayetteville-georgia-02-26-2027/event/0E006584AD4A8959"
     }
   ]
 }
