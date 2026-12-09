@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-09T03:26:40.543080+00:00",
+  "last_checked": "2026-12-09T20:14:49.200429+00:00",
   "matches": [
     {
       "id": "tm_evt1",
@@ -7445,6 +7445,16 @@
       ],
       "date": "2027-02-26",
       "url": "https://www.ticketmaster.com/butler-lexus-presents-lee-brice-live-fayetteville-georgia-02-26-2027/event/0E006584AD4A8959"
+    },
+    {
+      "id": "abs_touring_artist_alert!_samantha_fish_2026-12-09_7",
+      "artist": "Touring Artist Alert! Samantha Fish",
+      "venue": "Touring Artist Alert! Samantha Fish w/ Cedric Burnside, Daddy Long Legs at Center Stage, Atlanta",
+      "genres": [
+        "blues"
+      ],
+      "date": "2026-12-09",
+      "url": "https://www.facebook.com/events/1983295345723519"
     }
   ]
 }
