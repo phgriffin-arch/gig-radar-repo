@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-10T09:15:41.857467+00:00",
+  "last_checked": "2026-12-11T05:32:14.059957+00:00",
   "matches": [
     {
       "id": "tm_evt1",
@@ -7455,6 +7455,27 @@
       ],
       "date": "2026-12-09",
       "url": "https://www.facebook.com/events/1983295345723519"
+    },
+    {
+      "id": "tm_vvG1zZ_b6uo9Nl",
+      "artist": "Emily Ann Roberts",
+      "venue": "Buckhead Theatre by SCANA Energy",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-06-03",
+      "url": "https://www.ticketmaster.com/emily-ann-roberts-the-thread-tour-atlanta-georgia-06-03-2027/event/0E006581CD4578EB"
+    },
+    {
+      "id": "tm_Z7r9jZ1AAAtv7",
+      "artist": "Josh Turner",
+      "venue": "Walhalla Performing Arts Center",
+      "genres": [
+        "Country Folk",
+        "Country"
+      ],
+      "date": "2027-02-05",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAtv7"
     }
   ]
 }
