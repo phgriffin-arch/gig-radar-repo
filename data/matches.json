@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-14T13:09:16.202368+00:00",
+  "last_checked": "2026-12-15T11:53:29.001881+00:00",
   "matches": [
     {
       "id": "tm_evt1",
@@ -7486,6 +7486,77 @@
       ],
       "date": "2027-02-26",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVk7"
+    },
+    {
+      "id": "tm_G5eVZ_bxDV5zZ",
+      "artist": "Mary Chapin Carpenter",
+      "venue": "The Charleston Music Hall",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-08-12",
+      "url": "https://www.ticketmaster.com/mary-chapin-carpenter-charleston-south-carolina-08-12-2027/event/2D006588BBD0BE00"
+    },
+    {
+      "id": "tm_G5eVZ_bBrIUlk",
+      "artist": "Jay Webb",
+      "venue": "Music Farm",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-04-06",
+      "url": "https://www.ticketmaster.com/jay-webb-crashing-out-tour-charleston-south-carolina-04-06-2027/event/2D00658E9EA36AC6"
+    },
+    {
+      "id": "tm_Z7r9jZ1AAkAvP",
+      "artist": "Lyle Lovett",
+      "venue": "Ponte Vedra Concert Hall",
+      "genres": [
+        "Country Folk",
+        "Country"
+      ],
+      "date": "2027-02-09",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAvP"
+    },
+    {
+      "id": "tm_G5eVZ_bnsnYie",
+      "artist": "Country Nite",
+      "venue": "House of Blues Myrtle Beach",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-02-26",
+      "url": "https://www.ticketmaster.com/country-nite-north-myrtle-beach-south-carolina-02-26-2027/event/2D00658AB1AB0B02"
+    },
+    {
+      "id": "tm_vvG1zZ_bn4rpX0",
+      "artist": "Cole Swindell",
+      "venue": "Coca-Cola Roxy",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-03-05",
+      "url": "https://www.ticketmaster.com/949-the-bulls-20th-birthday-bash-atlanta-georgia-03-05-2027/event/0E00658A95796FA4"
+    },
+    {
+      "id": "tm_vvG1zZ_b20ihH8",
+      "artist": "Mary Chapin Carpenter",
+      "venue": "Atlanta Symphony Hall",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-08-13",
+      "url": "https://www.ticketmaster.com/mary-chapin-carpenter-atlanta-georgia-08-13-2027/event/0E006583E4B1BF10"
+    },
+    {
+      "id": "tm_G5eVZ_blOaQoV",
+      "artist": "Jay Webb",
+      "venue": "Neighborhood Theatre Tap Room",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-04-09",
+      "url": "https://www.ticketmaster.com/jay-webb-crashing-out-tour-charlotte-north-carolina-04-09-2027/event/2D00658AE025A474"
     }
   ]
 }
