@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-15T11:53:29.001881+00:00",
+  "last_checked": "2026-12-16T05:42:47.166568+00:00",
   "matches": [
     {
       "id": "tm_evt1",
@@ -7557,6 +7557,46 @@
       ],
       "date": "2027-04-09",
       "url": "https://www.ticketmaster.com/jay-webb-crashing-out-tour-charlotte-north-carolina-04-09-2027/event/2D00658AE025A474"
+    },
+    {
+      "id": "tm_vvG1zZ_bRLxT5D",
+      "artist": "Treaty Oak Revival",
+      "venue": "Enmarket Arena",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-02-25",
+      "url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-savannah-georgia-02-25-2027/event/0E00658BDF8BF2FB"
+    },
+    {
+      "id": "tm_G5eVZ_bX_Ybdd",
+      "artist": "Samantha Fish",
+      "venue": "The Senate",
+      "genres": [
+        "Blues"
+      ],
+      "date": "2027-03-09",
+      "url": "https://www.ticketmaster.com/samantha-fish-w-jd-simo-columbia-south-carolina-03-09-2027/event/2D00658F99C180C3"
+    },
+    {
+      "id": "tm_G5eVZ_bXf9ELG",
+      "artist": "Mary Chapin Carpenter",
+      "venue": "Knight Theater",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-08-15",
+      "url": "https://tix.blumenthalarts.org/online/default.asp?doWork::WScontent::loadArticle=Load&BOparam::WScontent::loadArticle::article_id=868CCD21-C4A1-4696-8AB8-115814D95B61"
+    },
+    {
+      "id": "tm_G5eVZ_bnw3-1R",
+      "artist": "Drake White",
+      "venue": "Neighborhood Theatre Main Room",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-05-21",
+      "url": "https://www.ticketmaster.com/drake-white-the-firestarters-tour-charlotte-north-carolina-05-21-2027/event/2D00658AB24A12AF"
     }
   ]
 }
