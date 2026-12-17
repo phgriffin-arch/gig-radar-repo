@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-17T12:38:14.885685+00:00",
+  "last_checked": "2026-12-17T19:35:48.898926+00:00",
   "matches": [
     {
       "id": "tm_evt1",
@@ -7607,6 +7607,16 @@
       ],
       "date": "2027-03-06",
       "url": "https://www.ticketmaster.com/hudson-westbrook-augusta-georgia-03-06-2027/event/0E00658FD3D864D4"
+    },
+    {
+      "id": "tm_vvG1zZ_bX6Axxm",
+      "artist": "Tank",
+      "venue": "Tabernacle Presented by iTHINK Financial",
+      "genres": [
+        "R&B"
+      ],
+      "date": "2027-05-21",
+      "url": "https://www.ticketmaster.com/tank-the-experience-tour-atlanta-georgia-05-21-2027/event/0E00658F871628AE"
     }
   ]
 }
