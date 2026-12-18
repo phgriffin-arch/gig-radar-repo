@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-18T09:16:40.081981+00:00",
+  "last_checked": "2026-12-18T17:30:22.837813+00:00",
   "matches": [
     {
       "id": "tm_evt1",
@@ -7617,6 +7617,27 @@
       ],
       "date": "2027-05-21",
       "url": "https://www.ticketmaster.com/tank-the-experience-tour-atlanta-georgia-05-21-2027/event/0E00658F871628AE"
+    },
+    {
+      "id": "tm_Z7r9jZ1AA7VAg",
+      "artist": "McCoy Moore",
+      "venue": "Heartwood Soundstage",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-01-28",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7VAg"
+    },
+    {
+      "id": "tm_Z7r9jZ1AAkAGK",
+      "artist": "Mary Chapin Carpenter",
+      "venue": "Knight Theater",
+      "genres": [
+        "Country Folk",
+        "Country"
+      ],
+      "date": "2027-08-15",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAGK"
     }
   ]
 }
