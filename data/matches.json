@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-18T21:42:34.449503+00:00",
+  "last_checked": "2026-12-19T04:28:49.696197+00:00",
   "matches": [
     {
       "id": "tm_evt1",
@@ -7658,6 +7658,26 @@
       ],
       "date": "2027-04-02",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7_vA"
+    },
+    {
+      "id": "tm_Z7r9jZ1AA7MbP",
+      "artist": "Vincent Mason",
+      "venue": "The Refinery Charleston",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-05-07",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7MbP"
+    },
+    {
+      "id": "tm_Z7r9jZ1AA7Mb_",
+      "artist": "Vincent Mason",
+      "venue": "FIVE",
+      "genres": [
+        "Country"
+      ],
+      "date": "2027-04-03",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Mb_"
     }
   ]
 }
