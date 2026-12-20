@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-20T04:12:31.376643+00:00",
+  "last_checked": "2026-12-20T11:48:34.662834+00:00",
   "matches": [
     {
       "id": "tm_evt1",
@@ -7678,6 +7678,17 @@
       ],
       "date": "2027-04-03",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Mb_"
+    },
+    {
+      "id": "tm_vvG1zZ__ePs4Vg",
+      "artist": "MIKE",
+      "venue": "Center Stage Theater",
+      "genres": [
+        "Trap",
+        "Hip-Hop/Rap"
+      ],
+      "date": "2027-04-08",
+      "url": "https://www.ticketmaster.com/speakeasy-presents-mike-atlanta-georgia-04-08-2027/event/0E006590A5C55D35"
     }
   ]
 }
